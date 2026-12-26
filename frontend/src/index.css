@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #EDE6D6;
+  color: #211D1A;
+}
+
+/* Stitched dashed divider, like bag seams */
+.stitch {
+  border-top: 2px dashed rgba(33, 29, 26, 0.25);
+}
+.stitch-b {
+  border-bottom: 2px dashed rgba(33, 29, 26, 0.25);
+}
+
+/* Luggage-tag hole punch */
+.tag-hole {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #EDE6D6;
+  border: 2px solid rgba(33, 29, 26, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #B08D57;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EDE6D6;
+}
